@@ -1,0 +1,68 @@
+{
+  "args": {
+    "task": "mrpc",
+    "mode": "full",
+    "model_name": "roberta-base",
+    "rank": 8,
+    "alpha": 8,
+    "lora_dropout": 0.0,
+    "epochs": 5,
+    "batch_size": 16,
+    "eval_batch_size": 32,
+    "lr": 2e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.06,
+    "max_seq_length": 128,
+    "seed": 42,
+    "output_dir": "D:\\Code\\University\\Projects\\NLP\\checkpoints",
+    "results_dir": "D:\\Code\\University\\Projects\\NLP\\results",
+    "save_name": null
+  },
+  "param_stats": {
+    "total_params": 124647170,
+    "trainable_params": 124647170,
+    "lora_params": 0,
+    "trainable_percent": 100.0,
+    "reduction_ratio": 1.0
+  },
+  "best_val_accuracy": 89.4607843137255,
+  "history": {
+    "train_loss": [
+      0.5707868509318518,
+      0.3458575096467267,
+      0.24548368476250249,
+      0.17527188431957494,
+      0.11223207999263769
+    ],
+    "val_loss": [
+      0.3511342881963803,
+      0.2945880895623794,
+      0.48916945019020486,
+      0.41356028387179744,
+      0.5223892124799582
+    ],
+    "val_accuracy": [
+      86.76470588235294,
+      87.99019607843137,
+      88.72549019607843,
+      89.4607843137255,
+      89.4607843137255
+    ],
+    "val_f1": [
+      90.6896551724138,
+      91.53713298791018,
+      92.12328767123287,
+      92.41622574955909,
+      92.4956369982548
+    ],
+    "epoch_time_sec": [
+      37.163694858551025,
+      29.36129355430603,
+      29.246496200561523,
+      29.269296169281006,
+      29.263136386871338
+    ],
+    "peak_vram_mb": 0.0,
+    "total_time_sec": 156.19857478141785
+  }
+}

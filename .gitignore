@@ -1,0 +1,48 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Model checkpoints and large weight files (prevents pushing 500MB+ models)
+checkpoints/*.pt
+checkpoints/*.bin
+checkpoints/*.safetensors
+checkpoints/*.ckpt
+*.pt
+*.bin
+*.safetensors
+*.ckpt
+
+# Keep folder structure tracked in git
+!checkpoints/.gitkeep
+!results/.gitkeep
+
+# Hugging Face caches & local data downloads
+.cache/
+hf_cache/
+datasets_cache/
+
+# Logs and runtime files
+*.log
+*.tmp
+*.swp
+.pytest_cache/
+
+# OS specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace

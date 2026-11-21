@@ -1,0 +1,4 @@
+Seq Length,Base (ms),LoRA Unmerged (ms),Unmerged Overhead (%),LoRA Merged (ms),Merged Overhead (%)
+64,7.78,10.65,+36.9%,7.67,-1.4%
+128,7.48,10.78,+44.0%,7.39,-1.2%
+256,11.26,13.04,+15.8%,10.68,-5.1%
